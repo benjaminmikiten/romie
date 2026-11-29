@@ -2,15 +2,23 @@
 
 ROMie runs on macOS, Windows and Linux. Download the latest release from the [GitHub releases page](https://github.com/JZimz/romie/releases) and grab the right file for your system.
 
-**macOS**: download the `.dmg` file, open it, and drag ROMie to your Applications folder.
+## System requirements
+
+- **macOS**: 13 (Ventura) or later, on Apple Silicon or Intel
+- **Windows**: 10 or later, 64-bit
+- **Linux**: 64-bit (x64 or ARM64) on a recent distribution, such as Ubuntu 24.04, Debian 13, or Fedora 39 and newer
+
+## Downloads
+
+**macOS**: download the `.zip` file for your Mac (`arm64` for Apple Silicon, `x64` for Intel), unzip it, and drag ROMie to your Applications folder.
 
 **Windows**: download the `.exe` installer and run it.
 
 **Linux** ([Flatpak coming soon](https://github.com/jzimz/romie/issues/41)):
 
-- **Any distribution**: download the `.appimage` installer and run it.
-- **Fedora / Arch based**: download the `.rpm` installer and run it.
-- **Debian / Ubuntu based**: download the `.deb` installer and run it.
+- **Any distribution** (including Arch): download the `.AppImage` file, make it executable (`chmod +x`), and run it.
+- **Fedora / openSUSE based**: download the `.rpm` package and install it.
+- **Debian / Ubuntu based**: download the `.deb` package and install it.
 
 That's it. No setup wizard, no account required.
 
@@ -20,4 +28,6 @@ When you open ROMie for the first time you'll have an empty library. Head over t
 
 ## Updates
 
-ROMie checks for updates automatically and will let you know when a new version is available. You can install it without losing any of your library data or settings.
+On macOS and Windows, ROMie checks for updates automatically and lets you know when a new version is ready. Updating never touches your library data or settings.
+
+On Linux, automatic updates aren't available yet. Grab the latest version from the [releases page](https://github.com/JZimz/romie/releases) and install it over the old one. Your library and settings are kept.

@@ -20,11 +20,11 @@ ROMie helps you import, organize, and sync your ROM libraries to portable retro 
 
 Each handheld operating system organizes ROMs differently. ROMie uses device profiles to handle this automatically. They're essentially system-to-folder mappings that ensure your ROMs end up in the right place on your device.
 
-- **OnionOS** (MiyooMini+)
-- **Knulli** (Universal)
-- **muOS** (MustardOS)
-- **ROCKNIX** (Various handhelds)
-- **Custom** - Create your own device profile
+- **Onion OS** (MiyooMini, MiyooMini+)
+- **muOS** (RG35XX family and other Anbernic devices)
+- **Knulli** (Anbernic and other ARM handhelds)
+- **RetroArch** - Generic profile for devices with a standard RetroArch folder layout
+- **Custom** - Download the profile template, adjust it for your device, and upload it
 
 ## Quick Start
 
@@ -38,9 +38,11 @@ Each handheld operating system organizes ROMs differently. ROMie uses device pro
 
 [Latest Releases](https://github.com/jzimz/romie/releases)
 
+Requires macOS 13 (Ventura) or later, 64-bit Windows 10 or later, or a recent 64-bit Linux distribution (Ubuntu 24.04, Debian 13, Fedora 39 or newer).
+
 - **macOS**: Download the `.zip` file
 - **Windows**: Download the `.exe` file
-- **Linux**: Download the `.deb`, `.rpm`, `.appimage` file (x64 and ARM64) - [Flatpak coming soon](https://github.com/jzimz/romie/issues/41)
+- **Linux**: Download the `.deb`, `.rpm`, or `.AppImage` file (x64 and ARM64) - [Flatpak coming soon](https://github.com/jzimz/romie/issues/41)
 
 ## Roadmap & Issues
 
